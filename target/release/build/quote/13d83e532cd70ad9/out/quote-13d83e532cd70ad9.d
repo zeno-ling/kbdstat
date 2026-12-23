@@ -1,0 +1,13 @@
+/home/eve/Projects/kbdstat/target/release/build/quote/13d83e532cd70ad9/out/quote-13d83e532cd70ad9.d: /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/lib.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ext.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/format.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ident_fragment.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/to_tokens.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/runtime.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/spanned.rs
+
+/home/eve/Projects/kbdstat/target/release/build/quote/13d83e532cd70ad9/out/libquote-13d83e532cd70ad9.rlib: /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/lib.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ext.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/format.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ident_fragment.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/to_tokens.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/runtime.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/spanned.rs
+
+/home/eve/Projects/kbdstat/target/release/build/quote/13d83e532cd70ad9/out/libquote-13d83e532cd70ad9.rmeta: /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/lib.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ext.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/format.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ident_fragment.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/to_tokens.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/runtime.rs /home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/spanned.rs
+
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/lib.rs:
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ext.rs:
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/format.rs:
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/ident_fragment.rs:
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/to_tokens.rs:
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/runtime.rs:
+/home/eve/.cargo/registry/src/rsproxy.cn-e3de039b2554c837/quote-1.0.47/src/spanned.rs:

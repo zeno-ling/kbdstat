@@ -1,0 +1,1 @@
+/home/eve/Projects/kbdstat/target/debug/kbdstat: /home/eve/Projects/kbdstat/src/capture.rs /home/eve/Projects/kbdstat/src/main.rs /home/eve/Projects/kbdstat/src/report.rs /home/eve/Projects/kbdstat/src/store.rs
